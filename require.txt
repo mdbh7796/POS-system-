@@ -1,0 +1,17 @@
+# Windows-specific dependencies
+pywin32
+pygetwindow
+pyautogui
+
+# Windows notifications
+win10toast
+
+# Windows system integration
+comtypes
+WMI
+
+# GUI & Data (Required by main.py)
+ttkbootstrap
+Pillow
+pandas
+matplotlib
